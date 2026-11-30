@@ -18,3 +18,6 @@ Source: Yahoo Finance, downloaded with yfinance 1.8.0 in November 2026, unless s
 ## Limitations
 
 - Yahoo Finance records no capital gains distributions for XIC over the period.
+
+
+Terms of use: the prices come from Yahoo Finance through yfinance, which is not affiliated with Yahoo. They are shared here for educational and non-commercial use only, so that the results can be reproduced exactly; Yahoo's terms of use apply to them (https://legal.yahoo.com/us/en/yahoo/terms/otos/index.html). Yahoo revises adjusted prices over time, so a new download can give slightly different numbers. The 3-month Treasury bill yields come from the Bank of Canada (series TB.CDN.90D.MID).
