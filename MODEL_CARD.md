@@ -26,13 +26,13 @@ This card describes the system that writes the monthly commentary of the six-ban
 - **Automatic checks (Section 6.4):** 50 to 80 words in exactly four sentences, in a fixed order; every required figure present and no other number; the sign and direction of every return and comparison match the facts; the best and worst banks named with their returns; no gaps such as "by 2 points", since gaps are not among the facts; word lists against advice, forecasts and invented causes. The template passes all the checks, and deliberately wrong texts are caught.
 - **Development (Section 6.6):** after five tries, the frozen prompt passed the checks at the first attempt in 107 of 108 months. This figure is optimistic, since it is the best of several tries on the same months.
 - **Test period (Sections 6.7 and 6.8):** all 120 texts passed the checks at the first attempt; no second attempt or template was needed.
-- **Stress test:** on 75 texts refused during the tuning, the second attempt fixed 60.
+- **Stress test:** the second attempt was tried on the 75 texts of tries 2 to 5 with an error. It fixed 28 of them, then 60 once it had been revised on these same texts (amendment of 21 November 2026), so 60 is optimistic. With the frozen prompt, it was never needed on the test period, so it has not been tested on new months.
 - **Hand review (Section 6.9):** no false statement and no broken rule in the 40 texts reviewed (20 random test months, two versions). A second review by an AI assistant found none either.
 - **Blind comparison (Section 6.9):** the first 7 pairs, shown without the month, all went to the template. The protocol was then amended (25 November 2026) to show the month above both texts, as in use. In the 40 new pairs, with the sides drawn at random, the model's text was preferred every time (chance of this by luck: below 0.0001). The only judge was the author, who also wrote the template.
 
 ## Bias, risks and limitations
 
-- **One judge and a small sample.** The only judge also wrote the template, and only 20 months were read by hand. The results do not show that advisors in general would prefer these texts, nor that the texts are always free of errors.
+- **One judge and a small sample.** The only judge also wrote the template, and only 20 months were read by hand. The template always uses the same wording, so the judge could recognize it: drawing the sides at random did not hide which text came from the model.
 - **The test months are older than the model.** The model may have read about 2016–2025 during its training. Since it never writes a number and the checks forbid causes and context, this risk is limited, but a test on months after the model's release would be stronger.
 - **The checks cover facts, not style.** Some wording reads oddly: "RBC achieved the highest twelve-month return of -12.7%" is correct, since RBC lost the least, but awkward for a loss.
 - **The model writes "this month"** instead of the month's name, so the month must be shown above each text.
