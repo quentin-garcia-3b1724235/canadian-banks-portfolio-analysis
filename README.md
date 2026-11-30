@@ -10,11 +10,12 @@ An analysis of an equal-weight portfolio of Canada's six largest banks (RBC, TD,
 - **Drawdowns:** the portfolio lost 54% between May 2007 and February 2009 and took 2.8 years to recover. In 2020, it lost 39%.
 - **Markowitz optimization:** the weights that maximized the Sharpe ratio on 2006–2015 did about as well as equal weights on 2016–2025 (Sharpe ratio 0.81 against 0.83), and re-optimizing every year did not help either (p-value 0.71). The optimizer was checked three ways: its weakness here is estimation error, not the optimization.
 - **A real ETF:** ZEB, an ETF that holds the same six banks, followed the portfolio closely over 2010–2025 (correlation 0.990) and returned 0.8 points less a year, mostly because of its fees.
-- **AI commentary:** an open-source model (Qwen3.5-4B, run in Google Colab) writes a short commentary each month; the code fills in every number, and automatic checks verify each text. On the test period (2016–2025), all 120 texts passed the checks at the first attempt, and no error was found in the 20 months read by hand.
+- **AI commentary:** an open-source model (Qwen3.5-4B, run in Google Colab) writes a short commentary each month; the code fills in every number, and automatic checks verify each text. On the test period (2016–2025), all 120 texts passed the checks at the first attempt, and no error was found in the 20 months read by hand. See the [model card](MODEL_CARD.md).
 
 ## What is in the repository
 
 - `notebooks/canadian_banks_analysis.ipynb`: the full analysis. Sections 1 to 5 cover the data, the quality checks, performance, diversification and risk; Section 6 the AI commentary; Section 7 the export for the dashboard.
+- [`MODEL_CARD.md`](MODEL_CARD.md): the model card of the AI commentary (design, tests, limitations).
 - `data/`: the prices and the other inputs (see `data/README.md`).
 - `results/`: the logs of the AI commentary (generated texts, checks, blind comparison, hand review).
 - The Tableau Public dashboard has four pages: Performance, Risk, AI commentary and a weight simulator.
