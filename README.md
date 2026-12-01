@@ -1,6 +1,6 @@
 # Canada's Big Six banks: portfolio performance, risk and AI commentary (2006–2025)
 
-An analysis of an equal-weight portfolio of Canada's six largest banks (RBC, TD, Scotiabank, BMO, CIBC and National Bank) against the market, from January 2006 to December 2025. The work is done in Python, shown an [interactive Tableau Public dashboard](https://public.tableau.com/app/profile/quentin.garcia/viz/CanadianBanksPortfolioDashboard/Dashboard), and includes monthly commentaries written by an open-source language model.
+An analysis of an equal-weight portfolio of Canada's six largest banks (RBC, TD, Scotiabank, BMO, CIBC and National Bank) against the market, from January 2006 to December 2025. The work is done in Python, shown in an [interactive Tableau Public dashboard](https://public.tableau.com/app/profile/quentin.garcia/viz/CanadianBanksPortfolioDashboard/Dashboard), and includes monthly commentaries written by an open-source language model.
 
 ## Key results
 [![The Performance page of the dashboard](images/Dashboard.png)](https://public.tableau.com/app/profile/quentin.garcia/viz/CanadianBanksPortfolioDashboard/Dashboard)
