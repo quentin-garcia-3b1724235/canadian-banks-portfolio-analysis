@@ -1,9 +1,9 @@
 # Canada's Big Six banks: portfolio performance, risk and AI commentary (2006–2025)
 
-An analysis of an equal-weight portfolio of Canada's six largest banks (RBC, TD, Scotiabank, BMO, CIBC and National Bank) against the market, from January 2006 to December 2025. The work is done in Python, shown in an interactive Tableau Public dashboard, and includes monthly commentaries written by an open-source language model.
+An analysis of an equal-weight portfolio of Canada's six largest banks (RBC, TD, Scotiabank, BMO, CIBC and National Bank) against the market, from January 2006 to December 2025. The work is done in Python, shown an [interactive Tableau Public dashboard](https://public.tableau.com/app/profile/quentin.garcia/viz/CanadianBanksPortfolioDashboard/Dashboard), and includes monthly commentaries written by an open-source language model.
 
 ## Key results
-
+[![The Performance page of the dashboard](images/dashboard.png)](https://public.tableau.com/app/profile/quentin.garcia/viz/CanadianBanksPortfolioDashboard/Dashboard)
 - **Growth:** $10,000 invested in the six-bank portfolio in January 2006 became $92,832 by December 2025 (11.8% a year), against $47,800 for the market ETF XIC (8.1% a year).
 - **Risk-adjusted return:** the portfolio's Sharpe ratio (0.58) is higher than the market's (0.45), but the gap is not statistically significant (p-value 0.38): twenty years of data are not enough to prove it.
 - **Diversification:** the six banks move together (average correlation 0.75), so holding all six only lowers volatility from 22.0% for a single bank to 19.5%.
@@ -18,7 +18,7 @@ An analysis of an equal-weight portfolio of Canada's six largest banks (RBC, TD,
 - [`MODEL_CARD.md`](MODEL_CARD.md): the model card of the AI commentary (design, tests, limitations).
 - `data/`: the prices and the other inputs (see `data/README.md`).
 - `results/`: the logs of the AI commentary (generated texts, checks, blind comparison, hand review).
-- The Tableau Public dashboard has four pages: Performance, Risk, AI commentary and a weight simulator.
+- The [Tableau Public dashboard](https://public.tableau.com/app/profile/quentin.garcia/viz/CanadianBanksPortfolioDashboard/Dashboard) has four pages: Performance, Risk, AI commentary and a weight simulator.
 
 ## Tools
 
